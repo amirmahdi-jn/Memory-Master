@@ -2,7 +2,7 @@
   "use strict";
 
   const CONFIG = {
-    url: "https://github.com/amirmahdi-jn/Memory-Master/archive/refs/tags/v1.0.zip",
+    url: "https://github.com/USER/REPO/releases/download/v1.0/Default.zip",
     filename: "default.zip",
     image: "./game.jpg",
     badge: "بازی جدید",
