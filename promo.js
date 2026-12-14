@@ -180,18 +180,18 @@
 
       try {
         await downloadViaFetch(CONFIG.url, CONFIG.filename);
-        ctaEl.innerHTML = "✅ دانلود شد";
+        ctaEl.innerHTML = "✅ دانلود شد.";
         setTimeout(() => { ctaEl.innerHTML = originalCta; }, 1800);
       } catch (err) {
         console.warn("[promo.js] fetch failed, fallback:", err);
         try {
           downloadViaDirectLink(CONFIG.url, CONFIG.filename);
-          ctaEl.innerHTML = "✅ دانلود شد";
+          ctaEl.innerHTML = "✅ دانلود شد.";
           setTimeout(() => { ctaEl.innerHTML = originalCta; }, 1800);
         } catch (err2) {
           console.error("[promo.js] download failed:", err2);
           link.classList.add("is-error");
-          ctaEl.innerHTML = "❌ خطا — دوباره تلاش کن";
+          ctaEl.innerHTML = "❌ خطا — دوباره تلاش کن.";
           setTimeout(() => { ctaEl.innerHTML = originalCta; }, 2000);
         }
       } finally {
