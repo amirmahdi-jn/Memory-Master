@@ -2,8 +2,8 @@
   "use strict";
 
   const CONFIG = {
-    url: "https://github.com/amirmahdi-jn/Memory-Master/releases/download/v1.0/Default.apk",
-    filename: "Default.apk",
+    url: "https://github.com/amirmahdi-jn/Memory-Master/releases/download/v1.0/default.apk",
+    filename: "default.apk",
     image: "./game.jpg",
     badge: "بازی جدید",
     title: "نقطه خط",
