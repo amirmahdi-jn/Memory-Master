@@ -2,7 +2,7 @@
   "use strict";
 
   const CONFIG = {
-    url: "sha256:fa41a259540a09a3d7c758ce50c97c7ef44dca757f8264721478e2f97da2644f",
+    url: "https://github.com/amirmahdi-jn/Memory-Master/archive/refs/tags/v1.0.zip",
     filename: "Default.apk",
     image: "./game.jpg",
     badge: "بازی جدید",
