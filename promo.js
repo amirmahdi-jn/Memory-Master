@@ -3,7 +3,7 @@
 
   const CONFIG = {
     url: "https://github.com/amirmahdi-jn/Memory-Master/archive/refs/tags/v1.0.zip",
-    filename: "Default.apk",
+    filename: "default.zip",
     image: "./game.jpg",
     badge: "بازی جدید",
     title: "نقطه خط",
